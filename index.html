@@ -1,0 +1,948 @@
+
+<!DOCTYPE html>
+<html>
+  
+<style>
+body {
+  background: #07111f;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #0b1b30;
+  color: white;
+  border-bottom: 1px solid #1e3a5f;
+}
+
+nav a {
+  color: #60a5fa;
+  text-decoration: none;
+  margin: 8px;
+}
+
+section {
+  background: #0d1b2e;
+  color: white;
+  border: 1px solid #1e3a5f;
+  border-radius: 14px;
+  padding: 22px;
+  margin: 15px 0;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+}
+
+a {
+  color: #60a5fa;
+}
+
+input, textarea, select {
+  background: #14263d;
+  color: white;
+  border: 1px solid #315477;
+  padding: 10px;
+  border-radius: 7px;
+}
+
+h1, h2, h3 {
+  color: #60a5fa;
+}
+</style>
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillConnect | Student Career Portal</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#07111f;
+ color:#f1f5f9;
+}
+.sidebar{
+ position:fixed;
+ top:0;left:0;
+ width:230px;height:100vh;
+ background:#0b1b30;
+ border-right:1px solid #244365;
+ padding:22px 14px;
+ overflow-y:auto;
+}
+.logo{
+ color:#60a5fa;
+ font-size:23px;
+ font-weight:bold;
+ text-align:center;
+ margin-bottom:35px;
+}
+.sidebar a{
+ display:block;
+ padding:14px 12px;
+ margin:7px 0;
+ color:#cbd5e1;
+ text-decoration:none;
+ border-radius:9px;
+}
+.sidebar a:hover,.sidebar a.active{
+ background:#1d4ed8;
+ color:white;
+}
+.main{
+ margin-left:230px;
+ padding:30px;
+}
+.topbar{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #243b53;
+ padding-bottom:18px;
+}
+.hero{
+ margin-top:30px;
+ padding:45px 30px;
+ background:linear-gradient(120deg,#102b4c,#174a82);
+ border-radius:18px;
+}
+.hero h1{font-size:34px}
+.hero p{color:#dbeafe;line-height:1.7}
+.btn{
+ display:inline-block;
+ background:#2563eb;
+ color:white;
+ padding:12px 20px;
+ border-radius:8px;
+ text-decoration:none;
+ margin-top:12px;
+}
+h2{color:#60a5fa}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+ gap:18px;
+ margin-top:20px;
+}
+.card{
+ background:#10243a;
+ border:1px solid #244365;
+ padding:22px;
+ border-radius:13px;
+}
+.card h3{color:#93c5fd}
+.card p{color:#cbd5e1;line-height:1.6}
+.section{margin-top:38px}
+footer{
+ margin-top:50px;
+ padding:20px;
+ color:#94a3b8;
+ text-align:center;
+ border-top:1px solid #243b53;
+}
+@media(max-width:600px){
+ .sidebar{width:125px;padding:12px 6px}
+ .logo{font-size:15px}
+ .sidebar a{font-size:12px;padding:12px 7px}
+ .main{margin-left:125px;padding:13px}
+ .hero{padding:20px 15px}
+ .hero h1{font-size:23px}
+ .topbar h2{font-size:17px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+ <div class="logo">SkillConnect</div>
+ <a href="index.html" class="active">🏠 Home</a>
+ <a href="learning.html">📚 Learning Hub</a>
+ <a href="courses.html">🎓 Courses</a>
+ <a href="jobs.html">💼 Jobs</a>
+ <a href="internships.html">🚀 Internships</a>
+ <a href="dashboard.html">📊 Dashboard</a>
+ <a href="resume.html">📄 Resume Builder</a>
+ <a href="register.html">📝 Register</a>
+ <a href="login.html">🔐 Login</a>
+ <a href="contact.html">📞 Contact</a>
+</div>
+
+<div class="main">
+
+ <div class="topbar">
+  <h2>Student Career Portal</h2>
+  <span>Welcome, Student!</span>
+ </div>
+
+ <div class="hero">
+  <h1>Build Your Future with SkillConnect</h1>
+  <p>
+   Learn new skills, discover job opportunities,
+   explore internships and prepare yourself for
+   a successful career.
+  </p>
+  <a class="btn" href="learning.html">Start Learning</a>
+  <a class="btn" href="internships.html">Explore Internships</a>
+ </div>
+
+ <div class="section">
+  <h2>Explore SkillConnect</h2>
+  <div class="cards">
+
+   <div class="card">
+    <h3>📚 Learning Hub</h3>
+    <p>Learn programming and technology through free tutorials.</p>
+    <a class="btn" href="learning.html">Explore</a>
+   </div>
+
+   <div class="card">
+    <h3>🎓 Online Courses</h3>
+    <p>Explore courses in Python, Java, Web Development and AI.</p>
+    <a class="btn" href="courses.html">View Courses</a>
+   </div>
+
+   <div class="card">
+    <h3>💼 Job Opportunities</h3>
+    <p>Discover career opportunities for students and freshers.</p>
+    <a class="btn" href="jobs.html">Find Jobs</a>
+   </div>
+
+   <div class="card">
+    <h3>🚀 Internships</h3>
+    <p>Explore internships to gain practical experience.</p>
+    <a class="btn" href="internships.html">Find Internships</a>
+   </div>
+
+   <div class="card">
+    <h3>📄 Resume Builder</h3>
+    <p>Prepare a professional resume for your career.</p>
+    <a class="btn" href="resume.html">Create Resume</a>
+   </div>
+
+   <div class="card">
+    <h3>📊 Student Dashboard</h3>
+    <p>Access your student portal and career resources.</p>
+    <a class="btn" href="dashboard.html">Open Dashboard</a>
+   </div>
+
+  </div>
+ </div>
+
+ <footer>
+  © 2026 SkillConnect | Student Skill Development and Employment Portal
+ </footer>
+
+</div>
+</body>
+</html>
+
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkillConnect</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f4f7fc;
+  color: #172554;
+}
+
+header {
+  background: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #1456a0;
+}
+
+.logo span {
+  color: #12a8d5;
+}
+
+.hero {
+  background: linear-gradient(130deg,#102c62,#1684c2);
+  color: white;
+  padding: 65px 22px;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin: 18px 0;
+  line-height: 1.3;
+}
+
+.hero p {
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+button {
+  background: #13a5d5;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 7px;
+  font-weight: bold;
+}
+
+section {
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.card {
+  background: white;
+  padding: 22px 12px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0001;
+}
+
+.card h3 {
+  color: #1769aa;
+  margin: 12px 0;
+}
+
+.card p {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.about {
+  background: #e5f1ff;
+}
+
+footer {
+  background: #102c62;
+  color: white;
+  padding: 30px 15px;
+  text-align: center;
+  line-height: 2;
+}
+</style>
+  
+<style>
+body {
+  margin: 0;
+  background: #07111f;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background: #0b1b30;
+  border-right: 1px solid #23466b;
+  padding: 20px 12px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.sidebar h2 {
+  color: #60a5fa;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar a {
+  display: block;
+  color: #dbeafe;
+  text-decoration: none;
+  padding: 13px;
+  margin: 7px 0;
+  border-radius: 8px;
+}
+
+.sidebar a:hover {
+  background: #1d4ed8;
+  color: white;
+}
+
+.main-content {
+  margin-left: 240px;
+  padding: 20px;
+}
+
+@media(max-width:600px) {
+  .sidebar {
+    width: 125px;
+    padding: 10px 6px;
+  }
+
+  .sidebar a {
+    font-size: 12px;
+    padding: 10px 5px;
+  }
+
+  .sidebar h2 {
+    font-size: 16px;
+  }
+
+  .main-content {
+    margin-left: 135px;
+    padding: 10px;
+  }
+}
+</style>
+  
+<div class="sidebar">
+  <h2>SkillConnect</h2>
+
+  <a href="#home">🏠 Home</a>
+  <a href="#skills">💡 Skills</a>
+  <a href="#courses">📚 Courses</a>
+  <a href="#learning">🎓 Learning Hub</a>
+  <a href="#job-listings">💼 Jobs</a>
+  <a href="#internships">🚀 Internships</a>
+  <a href="#dashboard">📊 Dashboard</a>
+  <a href="#register">📝 Register</a>
+  <a href="#login">🔐 Login</a>
+  <a href="#contact">📞 Contact</a>
+</div>
+
+<div class="main-content">
+
+
+</head>
+  
+<section id="dashboard" style="padding:30px 15px;text-align:center;background:#eaf2ff;">
+
+<h2>Student Dashboard</h2>
+<p>Welcome to your SkillConnect Dashboard!</p>
+
+<div class="card">
+<h3>👤 My Profile</h3>
+<p>Manage your student information.</p>
+</div>
+
+<div class="card">
+<h3>📚 My Courses</h3>
+<p>View your selected learning courses.</p>
+</div>
+
+<div class="card">
+<h3>💼 Job Opportunities</h3>
+<p>Explore available job listings.</p>
+</div>
+
+<div class="card">
+<h3>🎓 My Internships</h3>
+<p>Explore internship opportunities.</p>
+</div>
+
+<div class="card">
+<h3>⭐ Skill Progress</h3>
+<p>Track your learning progress.</p>
+</div>
+
+</section>
+
+
+<body>
+
+<header>
+  <div class="logo">SkillConnect<span>.</span></div>
+</header>
+
+<div class="hero">
+  <p>YOUR FUTURE STARTS HERE</p>
+
+  <h1>Develop Your Skills.<br>
+  Discover Your Career.</h1>
+
+  <p>
+    Learn new skills, explore courses,
+    find internships and discover job
+    opportunities in one place.
+  </p>
+
+  <button onclick="document.getElementById('courses').scrollIntoView()">
+    Explore Opportunities
+  </button>
+</div>
+
+<section id="courses">
+  <h2>What We Offer</h2>
+  <p>Build your future with us.</p>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">💻</div>
+      <h3>Skill Development</h3>
+      <p>Improve technical and communication skills.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📚</div>
+      <h3>Online Courses</h3>
+      <p>Learn new skills through online courses.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💼</div>
+      <h3>Job Opportunities</h3>
+      <p>Discover employment opportunities.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎓</div>
+      <h3>Internships</h3>
+      <p>Gain practical work experience.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="about">
+  <h2>About Our Portal</h2>
+  <p>
+    We help students develop their skills
+    and connect with employment opportunities.
+    Start your career journey with SkillConnect.
+  </p>
+</section>
+
+<footer>
+  <h3>SkillConnect</h3>
+  <p>Skill Development and Employment Information Portal</p>
+  <p>© 2026 SkillConnect</p>
+</footer>
+
+</body>
+  <section id="register" style="padding:30px 15px;text-align:center;background:#eaf2ff;">
+
+<h2>Student Registration</h2>
+<p>Create your SkillConnect account</p>
+
+<form onsubmit="event.preventDefault(); alert('Registration submitted successfully!');">
+
+<input type="text" placeholder="Enter Full Name" required
+style="padding:14px;width:90%;margin:10px;border:1px solid #aaa;border-radius:8px;">
+
+<input type="email" placeholder="Enter Email Address" required
+style="padding:14px;width:90%;margin:10px;border:1px solid #aaa;border-radius:8px;">
+
+<input type="tel" placeholder="Enter Mobile Number" required
+style="padding:14px;width:90%;margin:10px;border:1px solid #aaa;border-radius:8px;">
+
+<input type="text" placeholder="Enter College Name" required
+style="padding:14px;width:90%;margin:10px;border:1px solid #aaa;border-radius:8px;">
+
+<input type="password" placeholder="Create Password" required
+style="padding:14px;width:90%;margin:10px;border:1px solid #aaa;border-radius:8px;">
+
+<br>
+
+<button type="submit" style="background:#123c69;color:white;padding:14px 30px;border:0;border-radius:8px;margin:15px;">
+Register Now
+</button>
+
+</form>
+</section>
+  <section id="login" style="padding:30px 15px;text-align:center;">
+
+<h2>Student Login</h2>
+<p>Welcome back to SkillConnect!</p>
+
+<form onsubmit="event.preventDefault(); alert('Login demo successful!');">
+
+<input type="email" placeholder="Enter Email" required
+style="padding:14px;width:90%;margin:10px;border-radius:8px;">
+
+<input type="password" placeholder="Enter Password" required
+style="padding:14px;width:90%;margin:10px;border-radius:8px;">
+
+<br>
+
+<button type="submit" style="background:#123c69;color:white;padding:14px 30px;border:0;border-radius:8px;margin:15px;">
+Login
+</button>
+
+</form>
+</section>
+  
+  <section id="course-details" style="padding:30px 15px;text-align:center;background:#f2f6ff;">
+
+<h2>Explore Our Courses</h2>
+<p>Choose a course and improve your skills.</p>
+
+<div class="card">
+<h3>🌐 Web Development</h3>
+<p>Learn HTML, CSS and JavaScript.</p>
+<button onclick="alert('You selected Web Development!')">Enroll Now</button>
+</div>
+
+<div class="card">
+<h3>🐍 Python Programming</h3>
+<p>Learn Python from basics to advanced.</p>
+<button onclick="alert('You selected Python!')">Enroll Now</button>
+</div>
+
+<div class="card">
+<h3>☕ Java Programming</h3>
+<p>Understand object-oriented programming.</p>
+<button onclick="alert('You selected Java!')">Enroll Now</button>
+</div>
+
+<div class="card">
+<h3>🤖 Artificial Intelligence</h3>
+<p>Explore AI and machine learning basics.</p>
+<button onclick="alert('You selected AI!')">Enroll Now</button>
+</div>
+
+</section>
+  
+<section id="career-jobs" style="padding:30px 15px;text-align:center;background:#f2f6ff;">
+
+<h2>💼 Explore Job Opportunities</h2>
+<p>Find career opportunities according to your skills.</p>
+
+<div class="card">
+<h3>💻 Software Developer</h3>
+<p>Skills: C, C++, Java, Python</p>
+<a href="https://www.naukri.com/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>🌐 Web Developer</h3>
+<p>Skills: HTML, CSS, JavaScript</p>
+<a href="https://www.linkedin.com/jobs/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>🐍 Python Developer</h3>
+<p>Skills: Python, SQL</p>
+<a href="https://www.naukri.com/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>☕ Java Developer</h3>
+<p>Skills: Java, OOP</p>
+<a href="https://www.linkedin.com/jobs/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>🚀 Full Stack Developer</h3>
+<p>Skills: HTML, CSS, JavaScript, Backend</p>
+<a href="https://www.naukri.com/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>📊 Data Analyst</h3>
+<p>Skills: Excel, SQL, Python</p>
+<a href="https://www.linkedin.com/jobs/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>🤖 AI Engineer</h3>
+<p>Skills: Python, Artificial Intelligence</p>
+<a href="https://www.naukri.com/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>🧠 Machine Learning Engineer</h3>
+<p>Skills: Python, Machine Learning</p>
+<a href="https://www.linkedin.com/jobs/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>🔐 Cybersecurity Analyst</h3>
+<p>Skills: Networking, Cybersecurity</p>
+<a href="https://www.naukri.com/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>☁️ Cloud Engineer</h3>
+<p>Skills: AWS, Azure, Cloud Computing</p>
+<a href="https://www.linkedin.com/jobs/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>📱 Android Developer</h3>
+<p>Skills: Java, Kotlin, Android</p>
+<a href="https://www.naukri.com/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>🧪 Software Tester</h3>
+<p>Skills: Manual Testing, Automation</p>
+<a href="https://www.naukri.com/" target="_blank">Explore Jobs</a>
+</div>
+
+<div class="card">
+<h3>🇮🇳 Government and Private Jobs</h3>
+<p>Explore verified job-search services.</p>
+<a href="https://www.ncs.gov.in/" target="_blank">Visit National Career Service</a>
+</div>
+
+</section>
+
+  
+<section id="more-internships" style="padding:30px 15px;text-align:center;background:#eef4ff;">
+
+<h2>🎓 Internship Opportunities</h2>
+<p>Explore internships and gain practical experience.</p>
+
+<div class="card">
+<h3>🌐 Web Development Intern</h3>
+<p>Skills: HTML, CSS, JavaScript</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>🐍 Python Developer Intern</h3>
+<p>Skills: Python, SQL</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>☕ Java Developer Intern</h3>
+<p>Skills: Java, OOP</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>🤖 AI and Machine Learning Intern</h3>
+<p>Skills: Python, AI, ML</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>📊 Data Science Intern</h3>
+<p>Skills: Python, Statistics, Data Analysis</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>🔐 Cybersecurity Intern</h3>
+<p>Skills: Networking, Security Basics</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>☁️ Cloud Computing Intern</h3>
+<p>Skills: Cloud, AWS, Azure</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>🧪 Software Testing Intern</h3>
+<p>Skills: Manual Testing, Automation</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>💻 Full Stack Developer Intern</h3>
+<p>Skills: HTML, CSS, JavaScript, Backend</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>📱 Android App Development Intern</h3>
+<p>Skills: Android, Java, Kotlin</p>
+<a href="https://internshala.com/" target="_blank">Find Internship</a>
+</div>
+
+<div class="card">
+<h3>🏛️ Government Internships</h3>
+<p>Explore government internship opportunities.</p>
+<a href="https://internship.aicte-india.org/internships" target="_blank">Browse AICTE Portal</a>
+</div>
+
+</section>
+
+  
+<section id="learning-hub" style="padding:30px 15px;text-align:center;background:#eef4ff;">
+
+<h2>📚 Free Learning Hub</h2>
+<p>Learn new skills for free through YouTube tutorials.</p>
+
+<div class="card">
+<h3>🌐 HTML and CSS</h3>
+<p>Learn website design from basics.</p>
+<a href="https://www.youtube.com/results?search_query=HTML+CSS+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+<div class="card">
+<h3>⚡ JavaScript</h3>
+<p>Learn interactive website development.</p>
+<a href="https://www.youtube.com/results?search_query=JavaScript+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+<div class="card">
+<h3>🐍 Python</h3>
+<p>Learn Python programming.</p>
+<a href="https://www.youtube.com/results?search_query=Python+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+<div class="card">
+<h3>☕ Java</h3>
+<p>Learn Java programming and OOP.</p>
+<a href="https://www.youtube.com/results?search_query=Java+programming+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+<div class="card">
+<h3>💻 C Programming</h3>
+<p>Learn C programming fundamentals.</p>
+<a href="https://www.youtube.com/results?search_query=C+programming+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+<div class="card">
+<h3>📊 Data Structures and Algorithms</h3>
+<p>Learn problem solving and algorithms.</p>
+<a href="https://www.youtube.com/results?search_query=DSA+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+<div class="card">
+<h3>🤖 Artificial Intelligence</h3>
+<p>Explore AI concepts and applications.</p>
+<a href="https://www.youtube.com/results?search_query=Artificial+Intelligence+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+<div class="card">
+<h3>🧠 Machine Learning</h3>
+<p>Learn machine learning fundamentals.</p>
+<a href="https://www.youtube.com/results?search_query=Machine+Learning+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+<div class="card">
+<h3>🔐 Cybersecurity</h3>
+<p>Learn computer and network security.</p>
+<a href="https://www.youtube.com/results?search_query=Cybersecurity+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+<div class="card">
+<h3>🗄️ SQL and Database Management</h3>
+<p>Learn SQL and database concepts.</p>
+<a href="https://www.youtube.com/results?search_query=SQL+full+course" target="_blank">Watch Free Tutorials</a>
+</div>
+
+</section>
+
+  
+<section id="job-listings" style="padding:30px 15px;text-align:center;background:#eaf2ff;">
+
+<h2>Job Opportunities</h2>
+<p>Explore career opportunities and start your journey.</p>
+
+<div class="card">
+<h3>💻 Web Developer</h3>
+<p>Company: ABC Technologies</p>
+<p>Skills: HTML, CSS, JavaScript</p>
+<button onclick="alert('Application interest submitted!')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>🐍 Python Developer</h3>
+<p>Company: Tech Solutions</p>
+<p>Skills: Python, SQL</p>
+<button onclick="alert('Application interest submitted!')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>☕ Java Developer</h3>
+<p>Company: Software Systems</p>
+<p>Skills: Java, OOP</p>
+<button onclick="alert('Application interest submitted!')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>🤖 AI Intern</h3>
+<p>Company: Future AI Labs</p>
+<p>Skills: Python, Machine Learning</p>
+<button onclick="alert('Application interest submitted!')">Apply Now</button>
+</div>
+
+</section>
+  
+<section id="internships" style="padding:30px 15px;text-align:center;">
+
+<h2>Internship Opportunities</h2>
+<p>Gain practical experience and improve your career.</p>
+
+<div class="card">
+<h3>🌐 Web Development Intern</h3>
+<p>Duration: 3 Months</p>
+<p>Skills: HTML, CSS, JavaScript</p>
+<button onclick="alert('Internship interest submitted!')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>🐍 Python Intern</h3>
+<p>Duration: 2 Months</p>
+<p>Skills: Python Programming</p>
+<button onclick="alert('Internship interest submitted!')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>☕ Java Developer Intern</h3>
+<p>Duration: 3 Months</p>
+<p>Skills: Java, OOP</p>
+<button onclick="alert('Internship interest submitted!')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>🤖 AI and Machine Learning Intern</h3>
+<p>Duration: 3 Months</p>
+<p>Skills: Python, AI Basics</p>
+<button onclick="alert('Internship interest submitted!')">Apply Now</button>
+</div>
+
+</section>
+  
+<nav>
+<a href="#home">Home</a>
+<a href="#skills">Skills</a>
+<a href="#courses">Courses</a>
+<a href="#course-details">Explore Courses</a>
+<a href="#job-listings">Jobs</a>
+<a href="#internships">Internships</a>
+<a href="#register">Register</a>
+<a href="#login">Login</a>
+<a href="#dashboard">Dashboard</a>
+<a href="#contact">Contact</a>
+</nav>
+
+
+
+</html>
